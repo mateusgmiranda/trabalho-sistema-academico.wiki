@@ -30,7 +30,4 @@
 3. (Campo 3)
 
 ### REGRAS DE NEGOCIO
-(
-
-
-
+**(RN1)** {Regra de negócio 1)
