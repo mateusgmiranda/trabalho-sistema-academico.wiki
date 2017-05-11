@@ -1,7 +1,7 @@
 # Sistema Acadêmico
 
 ## Cadastros
- - [Cadastrar disciplina](https://github.com/mateusgmiranda/trabalho-sistema-academico/wiki/CADASTRAR-DISCIPLINA)
+ - [Cadastrar disciplina](Cadastrar Disciplina)
  - [Cadastrar professor](Cadastrar-Professor)
  - [Cadastrar aluno](Cadastrar-Aluno)
  - [Cadastrar responsável](Cadastrar-Responsável)
