@@ -24,7 +24,7 @@ Efetuar o cadastro de alunos no sistema
 **TURMA**
 1. NOME
 2. TURNO
-3. [CURSO](link_cadastro_de_curso)
+3. [CURSO](Cadastro_de_curso)
 4. DISCIPLINA
 5. ANO LETIVO
 
