@@ -2,38 +2,41 @@
 Efetuar o cadastro de turmas no sistema
 
 ### ATORES
-1. Secretária
+1. Administrador
 
 ### PRÉ-CONDIÇÕES
-1. Cadastro de curso
-2. Cadastro de disciplina
+1. Cadastro de professores
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de turmas
-2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
-3. Usuário seleciona opção "INCLUIR"
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
-5. Usuário preenche todos os campos e clica em "SALVAR"
+1. O administrador acessa o cadastro de professores
+2. Sistema exibe os professores já cadastradas (exibir todos os campos do cadastro)
+3. O administrador seleciona opção "INCLUIR"
+4. Sistema exibe a tela de cadastro de professores, com os seguintes campos: NOME, CPF,RG ,ANO ,DATA DE NASCIMENTO
+5. O administrador preenche todos os campos e clica em "SALVAR"
 6. Sistema valida as informações de acordo com as regras: RN1, RN2
-7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+7. Sistema exibe mensagem de sucesso "O cadastro de professores foi salvo com sucesso"
 
 ### FLUXOS ALTERNATIVOS
 **Nome da turma duplicado**
 1. Sistema valida regra de negócio RN1
-2. Sistema exibe mensagem "Já existe turma com o mesmo nome"
+2. Sistema exibe mensagem "Já existe um cadastro com o mesmo Nome"
+3. Sistema exibe mensagem "Já existe um cadastro com o mesmo CPF"
 
 ### ESTRUTURA DE DADOS
-**TURMA**
+**PROFESSORES**
 1. NOME
-2. TURNO
-3. [CURSO](link_cadastro_de_curso)
-4. DISCIPLINA
-5. ANO LETIVO
+2. CPF
+3. RG
+4. DATA DE NASCIMENTO
+5. [CURSO](link_cadastro_de_curso)
+6. ENDEREÇO
+7. GRADUAÇÃO
+7. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-**(RN1)** Validar o nome da turma
-- O sistema não deve permitir o cadastro de turma com um nome já existente
+**(RN1)** Validar o nome do professor
+- O sistema não deve permitir o cadastro de professor com um nome já existente
 
-**(RN2)** Validar a duplicidade de curso/ano/disciplina
-- O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
+**(RN2)** Validar a duplicidade de CPF/RG/NOME
+O sistema não deve permitir o cadastro de professor com CPF/RG/NOME já existente
 
