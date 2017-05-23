@@ -1,5 +1,5 @@
 ### DESCRIÇÃO
-Efetuar o cadastro de turmas no sistema.
+Efetuar o cadastro de responsável no sistema.
 
 ### ATORES
 1. Secretária.
@@ -9,13 +9,13 @@ Efetuar o cadastro de turmas no sistema.
 2. Cadastro de disciplina.
 
 ### FLUXO PRINCIPAL
-1. A secretária acessa o cadastro de turmas;
-2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro);
-3. Usuário seleciona opção "INCLUIR";
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME,CPF, RG;
-5. Usuário preenche todos os campos e clica em "SALVAR";
-6. Sistema valida as informações de acordo com as regras: RN1, RN2;
-7. Sistema exibe mensagem de sucesso "Turma salva com sucesso";
+1. A Secretária acessa o cadastro de turmas;
+2. O Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro);
+3. A Secretária seleciona opção "INCLUIR";
+4. O Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME,CPF, RG;
+5. A Secretária preenche todos os campos e clica em "SALVAR";
+6. O Sistema valida as informações de acordo com as regras: RN1, RN2;
+7. O Sistema exibe mensagem de sucesso "Turma salva com sucesso";
 
 ### FLUXOS ALTERNATIVOS
 **Nome do Responsável duplicado**
@@ -32,9 +32,6 @@ Efetuar o cadastro de turmas no sistema.
 6. CÓDIGO DO ALUNO;
 
 ### REGRAS DE NEGÓCIO
-**(RN1)** Validar o nome da turma
-- O sistema não deve permitir o cadastro de turma com um nome já existente.
-
-**(RN2)** Validar a duplicidade de curso/ano/disciplina
-- O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso.
+**(RN1)** Validar o nome do responsável
+- O sistema não deve permitir o cadastro do responsável com um nome já existente.
 
