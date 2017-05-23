@@ -3,7 +3,6 @@ Efetuar o cadastro de alunos no sistema.
 
 ### ATORES
 1. Secretária.
-2. Aluno.
 
 ### PRÉ-CONDIÇÕES
 1. Cadastro de turma.
