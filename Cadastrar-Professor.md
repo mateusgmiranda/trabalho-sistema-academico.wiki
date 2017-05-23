@@ -8,13 +8,13 @@ Efetuar o cadastro de turmas no sistema
 1. Cadastro de professores
 
 ### FLUXO PRINCIPAL
-1. O Administrador acessa o cadastro de professores
-2. Sistema exibe os professores já cadastradas (exibir todos os campos do cadastro)
-3. O Administrador seleciona opção "INCLUIR"
-4. Sistema exibe a tela de cadastro de professores, com os seguintes campos: NOME, CPF,RG ,ANO ,DATA DE NASCIMENTO
-5. O Administrador preenche todos os campos e clica em "SALVAR"
-6. Sistema valida as informações de acordo com as regras: RN1, RN2
-7. Sistema exibe mensagem de sucesso "O cadastro de professores foi salvo com sucesso"
+1. O Administrador acessa o cadastro de professores;
+2. Sistema exibe os professores já cadastradas (exibir todos os campos do cadastro);
+3. O Administrador seleciona opção "INCLUIR";
+4. Sistema exibe a tela de cadastro de professores, com os seguintes campos: NOME, CPF,RG ,ANO ,DATA DE NASCIMENTO;
+5. O Administrador preenche todos os campos e clica em "SALVAR";
+6. Sistema valida as informações de acordo com as regras: RN1, RN2;
+7. Sistema exibe mensagem de sucesso "O cadastro de professores foi salvo com sucesso";
 
 ### FLUXOS ALTERNATIVOS
 **Nome professor duplicado**
@@ -24,7 +24,7 @@ Efetuar o cadastro de turmas no sistema
 
 ### ESTRUTURA DE DADOS
 **PROFESSORES**
-1. CÓDIGO DO PROFESSOR
+1. CÓDIGO DO PROFESSOR;
 2. NOME;
 3. CPF;
 4. RG;
