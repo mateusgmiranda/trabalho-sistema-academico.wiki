@@ -23,12 +23,14 @@ Efetuar o cadastro de alunos no sistema
 
 ### ESTRUTURA DE DADOS
 **TURMA**
-1. NOME COMPLETO
-2. CPF
-3. TURNO
-4. [CURSO](Cadastro_de_curso)
-5. DISCIPLINA
-6. ANO LETIVO
+1. NOME
+2. SOBRENOME
+3. RG
+4. CPF
+5. TURNO
+6. [CURSO](Cadastro_de_curso)
+7. DISCIPLINA
+8. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** Validar o nome da turma
