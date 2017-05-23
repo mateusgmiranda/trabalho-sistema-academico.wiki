@@ -5,7 +5,8 @@ Efetuar o cadastro de alunos no sistema
 1. Secretária
 
 ### PRÉ-CONDIÇÕES
-1.
+1. Cadastro de Turma
+
 ### FLUXO PRINCIPAL
 1. Usuário acessa o cadastro de turmas
 2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
