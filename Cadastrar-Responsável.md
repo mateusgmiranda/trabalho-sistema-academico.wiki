@@ -34,4 +34,6 @@ Efetuar o cadastro de responsável no sistema.
 ### REGRAS DE NEGÓCIO
 **(RN1)** Validar o nome do responsável
 - O sistema não deve permitir o cadastro do responsável com um nome já existente.
+**(RN2)** Validar a duplicidade de CPF/RG/NOME
+O sistema não deve permitir o cadastro do responsável com CPF/RG/NOME já existente.
 
