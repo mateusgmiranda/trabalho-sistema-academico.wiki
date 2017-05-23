@@ -17,22 +17,22 @@ Efetuar o cadastro de turmas no sistema
 7. Sistema exibe mensagem de sucesso "O cadastro de professores foi salvo com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-**Nome da turma duplicado**
-1. Sistema valida regra de negócio RN1
-2. Sistema exibe mensagem "Já existe um cadastro com o mesmo Nome"
-3. Sistema exibe mensagem "Já existe um cadastro com o mesmo CPF"
+**Nome professor duplicado**
+1. Sistema valida regra de negócio RN1;
+2. Sistema exibe mensagem "Já existe um cadastro com o mesmo Nome";
+3. Sistema exibe mensagem "Já existe um cadastro com o mesmo CPF";
 
 ### ESTRUTURA DE DADOS
 **PROFESSORES**
 1. CÓDIGO DO PROFESSOR
-2. NOME
-3. CPF
-4. RG
-5. DATA DE NASCIMENTO
-6. [CURSO](link_cadastro_de_curso)
-7. ENDEREÇO
-8. GRADUAÇÃO
-9. ANO LETIVO
+2. NOME;
+3. CPF;
+4. RG;
+5. DATA DE NASCIMENTO;
+6. [CURSO](link_cadastro_de_curso);
+7. ENDEREÇO;
+8. GRADUAÇÃO;
+9. ANO LETIVO;
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** Validar o nome do professor
