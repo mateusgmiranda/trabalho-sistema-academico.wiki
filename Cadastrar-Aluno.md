@@ -23,7 +23,7 @@ Efetuar o cadastro de alunos no sistema
 
 ### ESTRUTURA DE DADOS
 **TURMA**
-1. ID DO ALUNO
+1. CÓDIGO DO ALUNO
 2. NOME
 3. SOBRENOME
 4. RG
