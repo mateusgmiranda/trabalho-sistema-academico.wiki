@@ -5,7 +5,7 @@ Efetuar o cadastro de disciplina
 1. Administrador
 
 ### PRÉ-CONDIÇÕES
-1. {Pré-condição 1}
+1. Cadastro de Turma
 
 ### FLUXO PRINCIPAL
 1. O administrador acessa o cadastro de disciplina
