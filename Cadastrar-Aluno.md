@@ -23,7 +23,7 @@ Efetuar o cadastro de alunos no sistema
 
 ### ESTRUTURA DE DADOS
 **TURMA**
-1. NOME
+1. NOME COMPLETO
 2. TURNO
 3. [CURSO](Cadastro_de_curso)
 4. DISCIPLINA
