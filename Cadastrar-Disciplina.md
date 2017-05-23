@@ -23,7 +23,7 @@ Efetuar o cadastro de disciplina
 
 ### ESTRUTURA DE DADOS
 **DISCIPLINA**
-1. CÓDIGO
+1. CÓDIGO DA DISCIPLINA
 2. NOME
 3. PERÍODO
 4. TIPO
